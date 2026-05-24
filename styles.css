@@ -1,0 +1,134 @@
+/* Reset global */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: #eef2f7;
+    color: #1e293b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* O <main> atua como o container principal do app */
+main {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    color: #0f172a;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 0.875rem;
+    color: #64748b;
+}
+
+/* Lista de valores */
+.tarifas {
+    background-color: #f8fafc;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    border: 1px solid #e2e8f0;
+}
+
+.tarifas h2 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #475569;
+    margin-bottom: 0.5rem;
+}
+
+.tarifas ul {
+    list-style: none;
+}
+
+.tarifas li {
+    font-size: 0.95rem;
+    padding: 0.25rem 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Entrada de dados */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+form label {
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+form input {
+    padding: 0.75rem;
+    font-size: 1.25rem;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    text-align: center;
+    font-weight: bold;
+    transition: border-color 0.2s;
+}
+
+form input:focus {
+    border-color: #2563eb;
+}
+
+/* Área de resposta (<output>) */
+.painel-comprovante h2 {
+    font-size: 0.875rem;
+    color: #64748b;
+    margin-bottom: 0.5rem;
+}
+
+output {
+    display: block;
+    background-color: #f1f5f9;
+    padding: 1.25rem;
+    border-radius: 8px;
+    min-height: 100px;
+    font-size: 1rem;
+    line-height: 1.6;
+    border-left: 4px solid #94a3b8;
+}
+
+/* Feedback Dinâmico via JavaScript */
+.erro {
+    color: #dc2626;
+    font-weight: 600;
+}
+
+.sucesso {
+    color: #16a34a;
+    font-weight: 600;
+    margin-top: 0.5rem;
+}
+
+.info {
+    color: #64748b;
+    font-style: italic;
+}

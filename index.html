@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Parquímetro Interativo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main>
+        <header>
+            <h1>Parquímetro Eletrônico</h1>
+            <p>Insira as moedas para liberar seu tempo de estacionamento.</p>
+        </header>
+
+        <section class="tabela-valores">
+            <h2>Tabela de Tarifas</h2>
+            <ul>
+                <li><strong>R$ 1,00</strong> = 30 minutos</li>
+                <li><strong>R$ 1,75</strong> = 60 minutos</li>
+                <li><strong>R$ 3,00</strong> = 120 minutos</li>
+            </ul>
+        </section>
+
+        <form id="formParquimetro">
+            <label for="valorInserido">Valor a Inserir (R$):</label>
+            <input 
+                type="number" 
+                id="valorInserido" 
+                step="0.01" min="0" placeholder="0,00" autofocus>
+            <button type="submit">Confirmar Pagamento</button>
+        </form>
+
+        <section class="painel-resultado">
+            <h2>Comprovante / Painel</h2>
+            <!-- O elemento output é ideal para exibir resultados sem precisar de divs -->
+            <output id="resultadoPainel">
+                Aguardando inserção de valores...
+            </output>
+        </section>
+    </main>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
